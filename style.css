@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo img {
+    height: 50px;
+  }
+  
+  .logo span {
+    font-weight: bold;
+    font-size: 14px;
+  }
+  
+  .menu {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+  }
+  
+  .right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 2px;
+  }
+  
+  .search-icon {
+    font-size: 18px;
+    margin-right: 8px;
+  }
+  
+  .search-box input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 160px;
+  }
+  
+  .login a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+  }
+  
+  /* PROMO SECTION */
+  .promo-section {
+    text-align: center;
+    padding: 20px 15px;
+    background-color: #fff;
+  }
+  
+  .promo-section p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  .promo-section .highlight {
+    font-weight: bold;
+  }
+  
+  .promo-section .promo-highlight {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  
+  .promo-banner {
+    margin: 20px auto;
+    max-width: 1000px;
+  }
+  
+  .promo-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .cta-button a {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-top: 20px;
+  }
+  
+  /* RESPONSIVE (Optional) */
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+  
+    .menu {
+      flex-direction: column;
+      width: 100%;
+      gap: 10px;
+    }
+  
+    .right-section {
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      gap: 10px;
+    }
+  
+    .search-box input {
+      width: 100%;
+    }
+  }
+  
+  
